@@ -1,13 +1,14 @@
 {
- "version": "1.1.0",
+ "type": "maj",
+ "app": "meephoto",
+ "plateforme": "windows",
+ "version": "1.2.0",
  "socle": "1.0.0",
- "fichier": "meephoto-1.1.0.gz",
- "taille": 40536570,
- "sha256": "c8c59e4a64dd573534c26815a07756a2e75182957af8f37872f332e0c3c6f456",
+ "fichier": "meephoto-1.2.0.gz",
+ "taille": 40538292,
+ "sha256": "2ccb12b018123fde05ebe679da9c2bae4aa1720d5a8f8ddd52d6a5dc0909e29c",
  "nouveautes": [
-  "501 modèles tout neufs, avec de vraies photos : posts, stories, miniatures, affiches, CV, menus, invitations, logos…",
-  "Des diapos : plusieurs pages, plein écran, et export en PDF ou PowerPoint",
-  "« Accorder au décor » : ta photo prend les couleurs et la lumière du fond, en un clic",
-  "520 photos gratuites et libres de droits, rangées par thème"
- ]
+  "Mises à jour protégées : tout ce qui n'est pas signé par Mee est refusé"
+ ],
+ "signature": "0y/1QznjXSSqS8RajMbsFXIY7Emt7EeNPKVuIb/9R+cSsUJvqBIoAF8v9zNWiutdnqHHhhAVb6kVmdIR2wCOAw=="
 }
