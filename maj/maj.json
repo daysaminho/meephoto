@@ -1,10 +1,12 @@
 {
- "version": "1.0.0",
+ "version": "1.0.1",
  "socle": "1.0.0",
- "fichier": "meephoto-1.0.0.gz",
- "taille": 2263269,
- "sha256": "6056beb7a63a384d0bcb129b7eb9c79974eafeabdcf94320cfcc472917dc09f1",
+ "fichier": "meephoto-1.0.1.gz",
+ "taille": 2264443,
+ "sha256": "3f5242bf31fa9dc34172b510f3b1a4ba1ca29aba0e166822bfa8cd3b93449dfc",
  "nouveautes": [
-  "Première version de MeePhoto"
+  "Bannières YouTube, avec la zone visible sur téléphone",
+  "Dégradés ronds et transparents, bouton Remplir toute l'image",
+  "Trois nouveaux modèles et des petits bugs en moins"
  ]
 }
