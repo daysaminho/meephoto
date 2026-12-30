@@ -1,0 +1,489 @@
+Photos fournies avec MeePhoto. Toutes sont CC0 ou dans le domaine public : utilisables librement, même pour vendre.
+Les fichiers finissant par -d sont les mêmes photos, détourées.
+
+bouclee-rouge : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+survet : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+casquette-jaune : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+dos-rouge : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+chignon-jaune : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+carre-jaune : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+profil-jaune : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+chapeau-jaune : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+ciel-gros-plan : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+lunettes-ciel : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+desert-rouge : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+desert-lunettes : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+desert-tresses : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+rousse-soleil : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+veste-chaine : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+lilas-fille : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+lilas-casquette : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+micro-jaune-f : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+micro-jaune-h : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+micro-jaune-n : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+rouge-lunettes : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+bleu-ombre : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-lunettes : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-capuche : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-femme : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-regard : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-bonnet : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-noeud : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-rousse : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-perles : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-col : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-nuit : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-main : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cine-sourire : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+retro-beret : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+retro-rose : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+retro-robe : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-boucles : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-moustache : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-bonnet : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-creoles : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-yeux : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-ombre : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-ancien : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-lunettes : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-chapeau : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-profil : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-leve : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-bras : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+nb-feutre : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+grimace : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+sourcil : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+moustache : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pull-roux : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+rire-roux : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+gars-jaune : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+casquette-bleue : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+tresses-corail : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+chapeau-soleil : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+marin : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+collier : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+prairie : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+montagne-veste : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+cheveux-ras : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+douce-lumiere : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+contre-jour : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+sourire-court : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+rire-frange : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+bonnet-bleu : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+selfie-mer : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+selfie-tresses : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+selfie-lunettes : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+barbe-rousse : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+retraite : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-gars : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-chignon : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-ecouteurs : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-bonnet : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-costume : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-directrice : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-blanc : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-lunettes : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-boucles : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-afro : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-locks : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-barbe : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-grise : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-brune : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-roux : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+pro-noir : https://github.com/oreo-design/human-avatar (portraits créés par ordinateur, aucune personne réelle, CC0)
+visage-main : https://stocksnap.io/photo/portrait-girl-MZSQCD7M6E, CC0 ou domaine public
+equipe-rire : https://stocksnap.io/photo/business-men-Q3N39D0OEJ, CC0 ou domaine public
+canape-jaune : https://stocksnap.io/photo/man-meeting-laptop-LSEX2DCZE4, CC0 ou domaine public
+profil-vent : https://stocksnap.io/photo/portrait-girl-72SYSNM8HR, CC0 ou domaine public
+gars-soleil : https://stocksnap.io/photo/male-portrait-NLX0RAPBGB, CC0 ou domaine public
+rue-sourire : https://stocksnap.io/photo/woman-urban-L5UFI4O2AZ, CC0 ou domaine public
+barbu-age : https://stocksnap.io/photo/oldman-portrait-TTOM5R7SFF, CC0 ou domaine public
+podcast-casque : https://stocksnap.io/photo/recording-studio-YA3HZPUFYL, CC0 ou domaine public
+disquaire : https://stocksnap.io/photo/people-woman-IE7WVNGKR4, CC0 ou domaine public
+lecteur : https://stocksnap.io/photo/man-reading-NEJC2MVDAZ, CC0 ou domaine public
+lectrice : https://stocksnap.io/photo/woman-business-BA1AUUYGDZ, CC0 ou domaine public
+piste-athle : https://stocksnap.io/photo/girl-sunglasses-ICTG923GZZ, CC0 ou domaine public
+chef-tete : https://stocksnap.io/photo/kitchen-cook-BKYKF373YG, CC0 ou domaine public
+chef-bleu : https://stocksnap.io/photo/people-man-FD2GMP6ES7, CC0 ou domaine public
+chef-patissier : https://stocksnap.io/photo/people-man-T08IOI7P1E, CC0 ou domaine public
+amies-table : https://stocksnap.io/photo/friends-dinner-RRSDBIHUMS, CC0 ou domaine public
+bureau-sourire : https://stocksnap.io/photo/black-portrait-T8VNJRQH7F, CC0 ou domaine public
+bras-croises : https://stocksnap.io/photo/confident-business-4Q1S53WMQ6, CC0 ou domaine public
+ainee-equipe : https://stocksnap.io/photo/senior-business-UTEZRDTKPP, CC0 ou domaine public
+reunion : https://stocksnap.io/photo/conference-room-meeting-GVUWVKUHZE, CC0 ou domaine public
+equipe-victoire : https://stocksnap.io/photo/business-team-E3JPI1GSMS, CC0 ou domaine public
+equipe-penchee : https://stocksnap.io/photo/business-people-AKSM11WW9N, CC0 ou domaine public
+devs : https://stocksnap.io/photo/colleagues-meeting-KPVOIKEPSG, CC0 ou domaine public
+devs-dessus : https://stocksnap.io/photo/coworker-working-QEUHCFGQNP, CC0 ou domaine public
+codeuse : https://stocksnap.io/photo/woman-developer-64EKVZ4V2B, CC0 ou domaine public
+serveuse : https://stocksnap.io/photo/woman-working-HIOJW30YKD, CC0 ou domaine public
+tableau-blanc : https://stocksnap.io/photo/designers-discuss-0IDDBGKWDX, CC0 ou domaine public
+fleuriste : https://stocksnap.io/photo/flower-shop-WNQMLAIYXP, CC0 ou domaine public
+telephone-rue : https://stocksnap.io/photo/businessman-call-0MQJHREWOL, CC0 ou domaine public
+photographe : https://stocksnap.io/photo/photographer-picture-H7TWLXT9GR, CC0 ou domaine public
+poterie : https://stocksnap.io/photo/art-clay-5AGZX1ZSDQ, CC0 ou domaine public
+marbre-noir : https://stocksnap.io/photo/dark-monochrome-5USK2FFEZ6, CC0 ou domaine public
+peinture-violette : https://stocksnap.io/photo/purple-pink-OPUZIGPN2J, CC0 ou domaine public
+spirale-bleue : https://stocksnap.io/photo/stripe-swirl-8MPR2NRPCV, CC0 ou domaine public
+peinture-rouge : https://stocksnap.io/photo/abstract-paint-BO2LNK630N, CC0 ou domaine public
+irise : https://stocksnap.io/photo/silky-background-QO7AHBYWQE, CC0 ou domaine public
+courbes-noires : https://stocksnap.io/photo/abstract-curves-5GBIMZHM8F, CC0 ou domaine public
+courbes-blanches : https://stocksnap.io/photo/white-shapes-HOGKNEMAUX, CC0 ou domaine public
+prisme : https://stocksnap.io/photo/pastel-flatlay-A0DYKMDRAL, CC0 ou domaine public
+cuivre : https://stocksnap.io/photo/flatlay-pastel-VNGQKLNMFM, CC0 ou domaine public
+crayons : https://stocksnap.io/photo/colorful-art-MGRJ54FH8H, CC0 ou domaine public
+feutres : https://stocksnap.io/photo/colorful-markers-S4IARJ9VLP, CC0 ou domaine public
+code : https://stocksnap.io/photo/code-coding-TIV258VG3N, CC0 ou domaine public
+nuancier : https://stocksnap.io/photo/color-swatches-VYSZEM4UWE, CC0 ou domaine public
+louvre : https://stocksnap.io/photo/thelouvre-paris-957CEA37FC, CC0 ou domaine public
+tour-courbe : https://stocksnap.io/photo/modern-building-GPH6CX8CAS, CC0 ou domaine public
+statue-barbe : https://stocksnap.io/photo/monochrome-art-2UVPC7BHW8, CC0 ou domaine public
+cour-ovale : https://stocksnap.io/photo/circular-courtyard-QERKICLHVD, CC0 ou domaine public
+loft : https://stocksnap.io/photo/modern-interior-YED8JWCWVB, CC0 ou domaine public
+ville-vitre : https://stocksnap.io/photo/home-office-TTSZNHYKJD, CC0 ou domaine public
+grande-roue : https://stocksnap.io/photo/night-terrace-X4YS7BWRV2, CC0 ou domaine public
+galerie : https://stocksnap.io/photo/people-man-606YAWY5OU, CC0 ou domaine public
+jungle : https://stocksnap.io/photo/tree-tropical-EQJTV9C5ZO, CC0 ou domaine public
+conteneurs : https://stocksnap.io/photo/container-van-RIG6ID482D, CC0 ou domaine public
+bureau-brique : https://stocksnap.io/photo/office-startup-FF93I0N2C1, CC0 ou domaine public
+torrefacteur : https://stocksnap.io/photo/people-coffee-1O28ZNOVP3, CC0 ou domaine public
+livres-rouges : https://stocksnap.io/photo/books-oldbooks-ZMINJHNLV1, CC0 ou domaine public
+cafe-livres : https://stocksnap.io/photo/coffee-cappuccino-XDUMGWPQMS, CC0 ou domaine public
+appareil : https://stocksnap.io/photo/helios-analog-ZCIZ1AWXTC, CC0 ou domaine public
+telephone-beton : https://stocksnap.io/photo/top-workspace-95I2IUOQ8A, CC0 ou domaine public
+carnet-ouvert : https://stocksnap.io/photo/notebook-desk-GRGCZJ7CNE, CC0 ou domaine public
+papeterie : https://stocksnap.io/photo/pastel-notebook-RVSCT8QOS1, CC0 ou domaine public
+cadre-plante : https://stocksnap.io/photo/frame-mockup-967F9FWWN0, CC0 ou domaine public
+savon : https://stocksnap.io/photo/soap-bath-AULHEZDSCC, CC0 ou domaine public
+cadeau-confettis : https://stocksnap.io/photo/gift-birthday-UTVTUMZ4LW, CC0 ou domaine public
+cadeau-kraft : https://stocksnap.io/photo/gift-box-PIHUS3UFDJ, CC0 ou domaine public
+casque-noir : https://stocksnap.io/photo/headphones-headset-674UH7HXHE, CC0 ou domaine public
+casque-main : https://stocksnap.io/photo/headphones-headset-7GXEM17E34, CC0 ou domaine public
+objectif : https://stocksnap.io/photo/camera-lens-FUL7CILDYQ, CC0 ou domaine public
+appareil-pro : https://stocksnap.io/photo/classic-camera-IMJ8QIYW3K, CC0 ou domaine public
+platine : https://stocksnap.io/photo/turntable-record-VMLRFJDW08, CC0 ou domaine public
+vinyle-orange : https://stocksnap.io/photo/turntable-record-0RN44JI11G, CC0 ou domaine public
+enceinte-rose : https://stocksnap.io/photo/pink-bluetooth-ITH1A9090C, CC0 ou domaine public
+drone : https://stocksnap.io/photo/drone-camera-FSMS59M93R, CC0 ou domaine public
+colis : https://stocksnap.io/photo/cardboard-box-USP4WCYPBW, CC0 ou domaine public
+fleurs-appareil : https://stocksnap.io/photo/botanical-flatlay-T6XJXYK40U, CC0 ou domaine public
+cocktail-bar : https://stocksnap.io/photo/bar-counter-YWDKYIFE2A, CC0 ou domaine public
+pain-olives : https://stocksnap.io/photo/homemade-bread-WELQ7DLMJQ, CC0 ou domaine public
+canard : https://stocksnap.io/photo/gourmet-food-BGROKWFVRK, CC0 ou domaine public
+expresso-martini : https://stocksnap.io/photo/espresso-martini-P3CXM17Z0E, CC0 ou domaine public
+feu : https://stocksnap.io/photo/fire-dark-BKRH7SD0D2, CC0 ou domaine public
+poisson : https://stocksnap.io/photo/gourmet-food-AW3QDDIGZP, CC0 ou domaine public
+farine : https://stocksnap.io/photo/food-cook-5ECBT47XF5, CC0 ou domaine public
+gin : https://stocksnap.io/photo/cocktail-glass-PAWENRFMUL, CC0 ou domaine public
+lampes : https://stocksnap.io/photo/rustic-restaurant-79KTHM0VTK, CC0 ou domaine public
+huitres : https://stocksnap.io/photo/table-restaurant-Y1ER9G6WJJ, CC0 ou domaine public
+pates : https://stocksnap.io/photo/food-plate-LF3YEO5Q13, CC0 ou domaine public
+pates-main : https://stocksnap.io/photo/pasta-flour-I4MIIMHZ5M, CC0 ou domaine public
+moules : https://stocksnap.io/photo/seafood-clams-IJOQFDYK3F, CC0 ou domaine public
+salade-blanche : https://stocksnap.io/photo/flatlay-plate-WZRTRRU0M7, CC0 ou domaine public
+tomates : https://stocksnap.io/photo/plate-flatlay-CRXYJIORPK, CC0 ou domaine public
+table-nuit : https://stocksnap.io/photo/dining-seating-LYZ6SGASGV, CC0 ou domaine public
+saint-jacques : https://stocksnap.io/photo/scallops-seafood-DBCBPQBRVV, CC0 ou domaine public
+spritz : https://stocksnap.io/photo/cocktail-drinks-EBFFMGDGR0, CC0 ou domaine public
+tarte : https://stocksnap.io/photo/pie-dessert-4NVN2HAVHV, CC0 ou domaine public
+passe : https://stocksnap.io/photo/food-chef-70RXKSHZDO, CC0 ou domaine public
+vin-verre : https://stocksnap.io/photo/wine-pour-VUOSOBFAQJ, CC0 ou domaine public
+panna : https://stocksnap.io/photo/dessert-panna-cotta-ELUR0DCHB3, CC0 ou domaine public
+oranges : https://stocksnap.io/photo/orange-fruit-3O4WGBKKE6, CC0 ou domaine public
+table-festin : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+fraises-chantilly : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+verrine : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+gateau-choco : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+tourte : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+fish-frites : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+saumon : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+burgers-oeuf : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+soupe : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+tartelettes : https://github.com/nmann111/british-food-stock-images (images créées par ordinateur, CC0)
+cartons : -, CC0 ou domaine public
+bougie : https://commons.wikimedia.org/wiki/File:Scented_candle_candlelight.jpg, CC0 ou domaine public
+machine-cafe : https://stocksnap.io/photo/technology-machines-0MLR4O66MP, CC0 ou domaine public
+grains : https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg, CC0 ou domaine public
+labrador : https://commons.wikimedia.org/wiki/File:Portrait_of_a_labrador_retriever.jpg, CC0 ou domaine public
+halteres : -, CC0 ou domaine public
+canape-clair : https://stocksnap.io/photo/couch-furniture-TQNWBTLHLY, CC0 ou domaine public
+cadeau-rouge : https://stocksnap.io/photo/christmas-holiday-N48V8SK5K3, CC0 ou domaine public
+guitare : https://stocksnap.io/photo/acoustic-guitar-LBCPMZCQPT, CC0 ou domaine public
+maison : https://commons.wikimedia.org/wiki/File:Newly_developed_single-family_home_in_northern_Germany.jpg, CC0 ou domaine public
+marche : https://www.rawpixel.com/image/3284018/free-photo-image-farmers-market-vegetables-store-fruit-shop, CC0 ou domaine public
+serviettes : https://commons.wikimedia.org/wiki/File:Zusammengelegte_Handt%C3%BCcher.jpg, CC0 ou domaine public
+tableau-vert : https://commons.wikimedia.org/wiki/File:Math_IMG_20220524_165943.jpg, CC0 ou domaine public
+atelier : -, CC0 ou domaine public
+perceuse : https://www.rawpixel.com/image/6041584/power-drill-free-public-domain-cc0-photo, CC0 ou domaine public
+latte : https://commons.wikimedia.org/wiki/File:Latte_-_Oui_Cr%C3%AAperie_2023-08-14.jpg, CC0 ou domaine public
+ciel-violet : https://commons.wikimedia.org/wiki/File:Sky_Clouds_Atmosphere.jpg, CC0 ou domaine public
+pizza : https://commons.wikimedia.org/wiki/File:Sausage_and_Avocado_Pizza.jpg, CC0 ou domaine public
+librairie : https://commons.wikimedia.org/wiki/File:Bookshelf_in_mongolia(2).jpg, CC0 ou domaine public
+vitrine-gateaux : https://commons.wikimedia.org/wiki/File:Sweetie_Pies_Bakery_-_December_2024_-_Sarah_Stierch_02.jpg, CC0 ou domaine public
+ruelle-coree : https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_06.jpg, CC0 ou domaine public
+bateaux : https://commons.wikimedia.org/wiki/File:Sopot_fishing_boats_1.jpg, CC0 ou domaine public
+velo-ville : https://commons.wikimedia.org/wiki/File:Male_cyclist_on_N_Dearborn_Street_bike_lane,_Chicago,_2025.jpg, CC0 ou domaine public
+boxer : https://commons.wikimedia.org/wiki/File:Boxer_(dog)_In_Iran,_Mostafa_Meraji_03.jpg, CC0 ou domaine public
+chatte : https://commons.wikimedia.org/wiki/File:Calico_Cat_Napping_on_Wooden_Fence.jpg, CC0 ou domaine public
+ange : https://commons.wikimedia.org/wiki/File:Bronze_statue_of_Eros_sleeping_MET_DP123905.jpg, CC0 ou domaine public
+bubble-tea : https://commons.wikimedia.org/wiki/File:Pearl_Milk_Tea_in_Chun_Shui_Tang.jpg, CC0 ou domaine public
+coucher-bordeaux : https://commons.wikimedia.org/wiki/File:Albanian_Sunrise_(28263902714).jpg, CC0 ou domaine public
+soleil-mer : https://commons.wikimedia.org/wiki/File:%D0%A1%D1%85%D1%96%D0%B4_%D1%81%D0%BE%D0%BD%D1%86%D1%8F_%D0%BD%D0%B0%D0%B4_%D0%BC%D0%BE%D1%80%D0%B5%D0%BC_%D0%BF%D0%BE%D0%B1%D0%BB%D0%B8%D0%B7%D1%83_%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D1%96%D0%B2%D0%BA%D0%B8.jpg, CC0 ou domaine public
+brume : https://commons.wikimedia.org/wiki/File:Cuesta_Ridge_Botanical_Special_Interest_Area,_Santa_Margarita,_United_States_(Unsplash).jpg, CC0 ou domaine public
+montagne-rose : https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg, CC0 ou domaine public
+fitz : https://commons.wikimedia.org/wiki/File:Fitz_Roy_1.jpg, CC0 ou domaine public
+lac-bleu : https://commons.wikimedia.org/wiki/File:Calm_Blue_Lake.jpg, CC0 ou domaine public
+lac-miroir : https://commons.wikimedia.org/wiki/File:Clouds_mirrored_in_a_mountain_lake_(Unsplash).jpg, CC0 ou domaine public
+foret-brume : https://commons.wikimedia.org/wiki/File:Great_Smoky_Mountains,_United_States_(Unsplash_SZbSyPX3Lsk).jpg, CC0 ou domaine public
+foret-rayons : https://commons.wikimedia.org/wiki/File:Arashiyama_Bamboo_Forest,_Kyoto,_Japan_(Unsplash).jpg, CC0 ou domaine public
+vague : https://commons.wikimedia.org/wiki/File:Caribbean_Sea_(Unsplash).jpg, CC0 ou domaine public
+cote : https://commons.wikimedia.org/wiki/File:Ocean_coast_at_beach_(Unsplash).jpg, CC0 ou domaine public
+palmier : https://commons.wikimedia.org/wiki/File:Bright,_white_clouds_(Unsplash).jpg, CC0 ou domaine public
+pleine-lune : https://commons.wikimedia.org/wiki/File:Chandler,_United_States_(Unsplash).jpg, CC0 ou domaine public
+neige-route : https://commons.wikimedia.org/wiki/File:Squirrel_Heaven_sunrise.jpg, CC0 ou domaine public
+neige-arbres : https://commons.wikimedia.org/wiki/File:Snow_road_by_the_river_(Unsplash).jpg, CC0 ou domaine public
+sapin-neige : https://commons.wikimedia.org/wiki/File:Two_pine_cones_(Unsplash).jpg, CC0 ou domaine public
+ciel-feu : https://commons.wikimedia.org/wiki/File:Stormy_sunset_clouds_over_Rome,_Italy.jpg, CC0 ou domaine public
+rose-rosee : https://commons.wikimedia.org/wiki/File:Rose_pink_flower_blossom.jpg, CC0 ou domaine public
+rose-noire : https://commons.wikimedia.org/wiki/File:Pink_Rose_(54027095207).jpg, CC0 ou domaine public
+pivoine : https://commons.wikimedia.org/wiki/File:Camellia_japonica_%27Prince_Frederick_William%27.jpg, CC0 ou domaine public
+gerbera : https://commons.wikimedia.org/wiki/File:Gerbera_daisy_-_DSC06409.jpg, CC0 ou domaine public
+tournesol : https://commons.wikimedia.org/wiki/File:Helianthus_annuus_-_Jardin_universitaire_Roger-Van_den_Hende,_Quebec_22.jpg, CC0 ou domaine public
+tournesol-ciel : https://commons.wikimedia.org/wiki/File:Ravne_pri_Zdolah-73392.jpg, CC0 ou domaine public
+cerisier : https://commons.wikimedia.org/wiki/File:Cherry-blossom-sky_(Unsplash).jpg, CC0 ou domaine public
+cerisier-blanc : https://commons.wikimedia.org/wiki/File:Cherry-blossom-branch_(Unsplash).jpg, CC0 ou domaine public
+magnolia : https://commons.wikimedia.org/wiki/File:Springtime_magnolia_(Unsplash).jpg, CC0 ou domaine public
+lavande : https://commons.wikimedia.org/wiki/File:Lavender_field_(Unsplash).jpg, CC0 ou domaine public
+lotus : https://commons.wikimedia.org/wiki/File:Lotus_flower_(978659).jpg, CC0 ou domaine public
+orchidee : https://commons.wikimedia.org/wiki/File:White_Orchids.JPG, CC0 ou domaine public
+tulipes : https://commons.wikimedia.org/wiki/File:Tulips_from_a_lover_(Unsplash).jpg, CC0 ou domaine public
+tulipes-vase : https://commons.wikimedia.org/wiki/File:A_Kiss_of_Pink_(Unsplash).jpg, CC0 ou domaine public
+coquelicots : https://commons.wikimedia.org/wiki/File:Poppies_bouquet_2017_G1.jpg, CC0 ou domaine public
+bouquet-roses : https://commons.wikimedia.org/wiki/File:FlowersMx.jpg, CC0 ou domaine public
+camelia : https://commons.wikimedia.org/wiki/File:Afternoon_in_the_garden._Camelia_Japonica._(49637098847).jpg, CC0 ou domaine public
+feuille-rouge : https://commons.wikimedia.org/wiki/File:Quercus_rubra_autumn_leaves,_Germany_-_pixabay.jpg, CC0 ou domaine public
+erable : https://commons.wikimedia.org/wiki/File:Autumn_leaves_%D0%92%D1%81%D0%B5_%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B8_%D0%BE%D1%81%D0%B5%D0%BD%D0%B8_%D0%9B%D0%B8%D1%81%D1%82%D1%8C%D1%8F_%D0%BA%D0%BB%D0%B5%D0%BD%D0%B0_21.jpg, CC0 ou domaine public
+fraise : https://commons.wikimedia.org/wiki/File:Strawberries-2.jpg, CC0 ou domaine public
+fraises : https://commons.wikimedia.org/wiki/File:Box_of_Strawberries_(Unsplash).jpg, CC0 ou domaine public
+cerises : https://commons.wikimedia.org/wiki/File:Cherries_in_young_nsw.jpg, CC0 ou domaine public
+raisin : https://commons.wikimedia.org/wiki/File:Berries(byJassyOnyae).jpg, CC0 ou domaine public
+mandarines : https://commons.wikimedia.org/wiki/File:Citrus_reticulata_fruit_2009_G1.jpg, CC0 ou domaine public
+the-citron : https://commons.wikimedia.org/wiki/File:Iced_tea_(Unsplash).jpg, CC0 ou domaine public
+cafe-dessus : https://commons.wikimedia.org/wiki/File:Canggu,_Indonesia_(Unsplash_mpSMThAU4OY).jpg, CC0 ou domaine public
+cafe-tasse : https://commons.wikimedia.org/wiki/File:Espresso_Coffee_01.jpg, CC0 ou domaine public
+chaton : https://commons.wikimedia.org/wiki/File:Kitten_hiding_under_a_plaid.jpg, CC0 ou domaine public
+chat-regard : https://commons.wikimedia.org/wiki/File:Hauskatze_(Juni_2026).jpg, CC0 ou domaine public
+shiba : https://commons.wikimedia.org/wiki/File:Shiba_inu_taiki.jpg, CC0 ou domaine public
+chiot : https://commons.wikimedia.org/wiki/File:Puppy_by_Jairo_Alzate,_2015.jpg, CC0 ou domaine public
+martin : https://commons.wikimedia.org/wiki/File:Kingfisher-2046453.jpg, CC0 ou domaine public
+papillon : https://commons.wikimedia.org/wiki/File:Agraulis_vanillae_at_Isla_Margarita.jpg, CC0 ou domaine public
+cygne : https://commons.wikimedia.org/wiki/File:Swans_on_Lake_Bled.jpg, CC0 ou domaine public
+fenetre : https://commons.wikimedia.org/wiki/File:Bucharest,_Romania_(Unsplash_Q4PvX80itZ0).jpg, CC0 ou domaine public
+cascade : https://commons.wikimedia.org/wiki/File:Green_cascade_in_Bridal_Veil_Falls_(Unsplash).jpg, CC0 ou domaine public
+aube-lac : https://commons.wikimedia.org/wiki/File:Sunrise_by_the_mountains_and_the_clouds.jpg, CC0 ou domaine public
+chrysantheme : https://commons.wikimedia.org/wiki/File:Violet_Chrys%C3%A1nthemum.jpg, CC0 ou domaine public
+poinsettia : https://commons.wikimedia.org/wiki/File:Poinsettia_(23537221250).jpg, CC0 ou domaine public
+ballons : https://stocksnap.io/photo/happy-birthday-ICAFQZXX7W, CC0 ou domaine public
+gateau-bougies : https://stocksnap.io/photo/birthday-cake-W7T1J6B7DM, CC0 ou domaine public
+bougie-fete : https://stocksnap.io/photo/events-birthday-7XQHYBOHLC, CC0 ou domaine public
+bebe-dort : https://stocksnap.io/photo/happy-baby-6UCQGZ6Q0W, CC0 ou domaine public
+bebe-pied : https://stocksnap.io/photo/small-baby-FKXNHWCQJK, CC0 ou domaine public
+chaussons : https://stocksnap.io/photo/baby-shoes-AM0TUTSZ4U, CC0 ou domaine public
+mariee : https://stocksnap.io/photo/bride-bridal-K0UO3I9GO3, CC0 ou domaine public
+bouquet-mariee : https://stocksnap.io/photo/bride-bridesmaid-NRLASOVURK, CC0 ou domaine public
+mains-mariage : https://stocksnap.io/photo/wedding-couple-YJHZWANTEG, CC0 ou domaine public
+alliances : https://stocksnap.io/photo/wedding-marriage-Z1D7QPZ84F, CC0 ou domaine public
+confettis : https://stocksnap.io/photo/gift-birthday-OJJY818LOZ, CC0 ou domaine public
+guirlande : https://wordpress.org/photos/photo/68165be12b/, CC0 ou domaine public
+henne : https://commons.wikimedia.org/w/index.php?curid=145381561, CC0 ou domaine public
+lanterne : https://wordpress.org/photos/photo/94169e1156/, CC0 ou domaine public
+bougies-rang : https://wordpress.org/photos/photo/155635a00a/, CC0 ou domaine public
+mosquee : https://wordpress.org/photos/photo/932666aadf/, CC0 ou domaine public
+concert-coeur : https://stocksnap.io/photo/crowd-people-IUJP9OI22I, CC0 ou domaine public
+concert-orange : https://stocksnap.io/photo/people-party-AWAFB2ZLMS, CC0 ou domaine public
+concert-nb : https://stocksnap.io/photo/guy-man-IX7PKCRKDK, CC0 ou domaine public
+sieges : https://www.rawpixel.com/image/5927096/photo-image-public-domain-room-free, CC0 ou domaine public
+ville-pluie : https://stocksnap.io/photo/night-city-MIONYWYWGU, CC0 ou domaine public
+feux : https://stocksnap.io/photo/fireworks-background-CPLJUAMC1T, CC0 ou domaine public
+stade : https://www.rawpixel.com/image/11101925/southern-hemisphere-super-game, CC0 ou domaine public
+danse : https://www.flickr.com/photos/34409164@N06/5030978417, CC0 ou domaine public
+troupe : https://www.flickr.com/photos/134881604@N03/25053015765, CC0 ou domaine public
+popcorn : https://www.flickr.com/photos/140641142@N05/49243979568, CC0 ou domaine public
+neon : https://stocksnap.io/photo/operahouse-lights-4BDBA9091F, CC0 ou domaine public
+ballon-basket : https://stocksnap.io/photo/XREEJO0CPH, CC0 ou domaine public
+panier-palmiers : https://stocksnap.io/photo/BTIEX3RTYY, CC0 ou domaine public
+filet-foot : https://stocksnap.io/photo/1IIEPDOFFI, CC0 ou domaine public
+foot-nuit : https://stocksnap.io/photo/5FKA3VHPRW, CC0 ou domaine public
+tennis-court : https://stocksnap.io/photo/T4LLIX5GEX, CC0 ou domaine public
+burger : https://stocksnap.io/photo/ham-burger-JSFGN9B9CV, CC0 ou domaine public
+abdos : https://stocksnap.io/photo/girl-woman-37CB0NNMNC, CC0 ou domaine public
+maison-nuit : https://www.rawpixel.com/image/5907441/photo-image-light-public-domain-house, CC0 ou domaine public
+cles : https://stocksnap.io/photo/wrench-sockets-M07SV6AMBD, CC0 ou domaine public
+plans : https://stocksnap.io/photo/floorplan-workshop-N3BPNPN0FY, CC0 ou domaine public
+burgers : https://www.flickr.com/photos/125178378@N02/15017552912, CC0 ou domaine public
+tacos : https://stocksnap.io/photo/mexican-tacos-UPG7YS3LGW, CC0 ou domaine public
+pancakes : https://stocksnap.io/photo/strawberry-pancake-KBEYS7KRA3, CC0 ou domaine public
+poke : https://stocksnap.io/photo/rice-bowl-CCBWIQCNEJ, CC0 ou domaine public
+ramen : https://stocksnap.io/photo/ramen-noodles-KKMQPWQK6H, CC0 ou domaine public
+salade : https://stocksnap.io/photo/salad-lettuce-XFILTLJSJU, CC0 ou domaine public
+curry : https://stocksnap.io/photo/chicken-rice-MS5GA8U814, CC0 ou domaine public
+kebab : https://www.rawpixel.com/image/3294551/free-photo-image-sandwich-bread-bun, CC0 ou domaine public
+wrap : https://stocksnap.io/photo/sandwich-plate-M9SLUDGRNT, CC0 ou domaine public
+scene-bleue : https://stocksnap.io/photo/music-concert-L695JG265J, CC0 ou domaine public
+scene-rose : https://stocksnap.io/photo/concert-show-4SRA1ZTKGU, CC0 ou domaine public
+scene-verte : https://stocksnap.io/photo/people-men-PJ3XCKIFKU, CC0 ou domaine public
+scene-pluie : https://stocksnap.io/photo/confetti-concert-IHNJQ2HEXD, CC0 ou domaine public
+guitariste : https://stocksnap.io/photo/acoustic-guitar-X61WN91SJ7, CC0 ou domaine public
+fumee-rouge : https://stocksnap.io/photo/concert-singer-F66MXRQS1K, CC0 ou domaine public
+soin-visage : https://stocksnap.io/photo/phone-hand-DJUOGBUEPF, CC0 ou domaine public
+soin-coton : https://stocksnap.io/photo/technology-gadgets-9JO1KDKQFK, CC0 ou domaine public
+soin-serum : https://stocksnap.io/photo/phone-hand-1FFGX7HQDE, CC0 ou domaine public
+femme-feuille : https://stocksnap.io/photo/iphone-camera-23EP0JGC5E, CC0 ou domaine public
+tente-nuit : https://stocksnap.io/photo/smartphone-camera-TBGNSSQV6B, CC0 ou domaine public
+cabane-a : https://stocksnap.io/photo/phone-hand-1FFGX7HQDE, CC0 ou domaine public
+feu-camp : https://stocksnap.io/photo/smartphone-cellphone-J58JT39MOI, CC0 ou domaine public
+brume-vallee : https://stocksnap.io/photo/iphone-smartphone-AQZQ7RGC7R, CC0 ou domaine public
+robe-arcades : https://stocksnap.io/photo/phone-hand-1FFGX7HQDE, CC0 ou domaine public
+kaki : https://stocksnap.io/photo/smartphone-camera-TBGNSSQV6B, CC0 ou domaine public
+costume-bleu : https://stocksnap.io/photo/smartphone-cellphone-J58JT39MOI, CC0 ou domaine public
+cintres : https://stocksnap.io/photo/mobile-smartphone-ASEQPBZMMX, CC0 ou domaine public
+chat-noir : https://stocksnap.io/photo/mobile-smartphone-ASEQPBZMMX, CC0 ou domaine public
+randonnee : https://stocksnap.io/photo/iphone-camera-23EP0JGC5E, CC0 ou domaine public
+sommet : https://stocksnap.io/photo/mobile-smartphone-ASEQPBZMMX, CC0 ou domaine public
+tente-vue : https://stocksnap.io/photo/iphone-camera-WHTEJ8X4SX, CC0 ou domaine public
+voie-lactee : https://stocksnap.io/photo/smartphone-cellphone-J58JT39MOI, CC0 ou domaine public
+crete : https://stocksnap.io/photo/smartphone-camera-TBGNSSQV6B, CC0 ou domaine public
+telephone-main : https://stocksnap.io/photo/phone-hand-1FFGX7HQDE, CC0 ou domaine public
+concert-tel : https://stocksnap.io/photo/technology-photography-FZAOLZ9VRN, CC0 ou domaine public
+amis-tel : https://stocksnap.io/photo/people-men-XO53SBWVMF, CC0 ou domaine public
+bureau-dessus : https://stocksnap.io/photo/smartphone-camera-TBGNSSQV6B, CC0 ou domaine public
+sac-cuir : https://www.flickr.com/photos/198895458@N04/53097411519, CC0 ou domaine public
+lunettes-duo : https://stocksnap.io/photo/sunglasses-summer-EVAARS1W4M, CC0 ou domaine public
+parapluies : https://stocksnap.io/photo/umbrellas-sky-MIFDXUR2VY, CC0 ou domaine public
+nageur : https://stocksnap.io/photo/swimming-diving-TOAF0RNGEG, CC0 ou domaine public
+course : https://stocksnap.io/photo/fitness-woman-MIBKRELQIO, CC0 ou domaine public
+panier-basket : https://stocksnap.io/photo/basketball-net-PF48OHZFI4, CC0 ou domaine public
+ongles : https://stocksnap.io/photo/background-fashion-S6RLOBPAOZ, CC0 ou domaine public
+rouges : https://stocksnap.io/photo/lipstick-beauty-7BQYY7CGAE, CC0 ou domaine public
+moto : https://www.rawpixel.com/image/6038276/motorcycle-engine-free-public-domain-cc0-photo, CC0 ou domaine public
+lavage : https://www.flickr.com/photos/52775988@N00/53743569328, CC0 ou domaine public
+outils : https://www.flickr.com/photos/47121680@N00/52546477632, CC0 ou domaine public
+fils : https://www.rawpixel.com/image/5924439/photo-image-white-background-public-domain-line, CC0 ou domaine public
+ampoule : https://stocksnap.io/photo/light-bulb-LE8PCMM4GS, CC0 ou domaine public
+tele : https://stocksnap.io/photo/tv-television-E5XKV8B7TJ, CC0 ou domaine public
+ordi : https://stocksnap.io/photo/macbook-laptop-DUAHA1V312, CC0 ou domaine public
+dressing : https://www.rawpixel.com/image/3283850/free-photo-image-clothes-closet-dressing-room, CC0 ou domaine public
+bulldog : https://www.rawpixel.com/image/5916406/image-background-desktop-wallpaper-public-domain, CC0 ou domaine public
+corgi : https://www.rawpixel.com/image/3298488/free-photo-image-dog-accessory-animal, CC0 ou domaine public
+bonsai : https://www.flickr.com/photos/73080909@N03/14564004742, CC0 ou domaine public
+peinture-pots : https://stocksnap.io/photo/paint-supplies-0BDFNIEMFZ, CC0 ou domaine public
+valises : https://stocksnap.io/photo/still-items-FLI26W5VXU, CC0 ou domaine public
+casque-fille : https://stocksnap.io/photo/woman-headphones-NOLZXJLYKF, CC0 ou domaine public
+guitare-grise : https://stocksnap.io/photo/guitar-music-8N3NW8ZGRT, CC0 ou domaine public
+jouets : https://www.rawpixel.com/image/5919257/photo-image-public-domain-house-home, CC0 ou domaine public
+meubles : https://stocksnap.io/photo/apartment-bed-EGXWIV409M, CC0 ou domaine public
+mains-concert : CC0 pxhere-silhouette-light-group-people-868620.jpg
+tours-verre : CC0 pxhere-architecture-structure-sky-window-877703.jpg
+immeuble-soir : CC0 openverse-a-cityscape-at-dusk-featuring-a-e55fa38bb2e3.jpg
+foret-verte : CC0 pxhere-tree-nature-forest-wilderness-100653.jpg
+fjord : CC0 pxhere-sea-ocean-coast-person-7904.jpg
+route : CC0 pxhere-landscape-nature-horizon-mountain-657518.jpg
+bras-ouverts : CC0 pxhere-sea-horizon-beach-silhouette-764600.jpg
+nuit-etoilee : CC0 pxhere-sky-atmosphere-night-galaxy-1438039.jpg
+allumettes : CC0 pxhere-macro-wood-red-color-835998.jpg
+bureau-orange : CC0 openverse-cozy-contemporary-office-nook-with-a-03610c97b6fe.jpg
+crayon-taille : CC0 pxhere-notebook-writing-wood-office-697821.jpg
+brouillard-tours : CC0 pxhere-light-architecture-wing-building-117936.jpg
+etincelle : CC0 pxhere-light-girl-hand-people-1081678.jpg
+bengalas : https://stocksnap.io/photo/night-sparklers-JYTTZMY9SC, CC0 ou domaine public
+champagne : https://www.rawpixel.com/image/5974759/photo-image-public-domain-glass-cocktail, CC0 ou domaine public
+salle-mariage : | salon.webp | StockSnap `5K1C2ZXZZP` |, CC0 ou domaine public
+couple-soleil : | tira-atardecer.webp | StockSnap `GI154PSYGF` |, CC0 ou domaine public
+brindis : | tira-brindis.webp | StockSnap `X3UU2014U4` |, CC0 ou domaine public
+bouquet-rose : | tira-ramo.webp | StockSnap `3RI84R6CYH` |, CC0 ou domaine public
+silhouettes : https://stocksnap.io/photo/maldives-sunset-42CCSLBXA7, CC0 ou domaine public
+manette-bleue : https://stocksnap.io/photo/controller-videogames-OZ4IBMDS8E, CC0 ou domaine public
+manette-lumiere : https://stocksnap.io/photo/sony-playstation-RCTXTLCXH6, CC0 ou domaine public
+arcade : https://stocksnap.io/photo/fun-games-NRI5VQ95W0, CC0 ou domaine public
+clavier-neon : https://stocksnap.io/photo/illuminated-keyboard-VDOVPJ7HFK, CC0 ou domaine public
+bureau-violet : https://stocksnap.io/photo/computer-keyboard-V89HFPEFN3, CC0 ou domaine public
+casque-nuit : https://stocksnap.io/photo/headphones-audio-1Y69ONYCCZ, CC0 ou domaine public
+micro-nuit : https://stocksnap.io/photo/microphone-music-VIGKZY2P20, CC0 ou domaine public
+micro-studio : https://stocksnap.io/photo/mic-microphone-ZHNV9TMT7A, CC0 ou domaine public
+des : https://stocksnap.io/photo/dice-game-IMUB39JBN1, CC0 ou domaine public
+echecs : https://stocksnap.io/photo/chess-game-308ED74931, CC0 ou domaine public
+globes : https://stocksnap.io/photo/globe-world-F3BLO7N7WB, CC0 ou domaine public
+boussole : https://stocksnap.io/photo/wood-wooden-I127JE8FZW, CC0 ou domaine public
+crayons-couleur : https://stocksnap.io/photo/pastel-crayons-BLSTJUX1J3, CC0 ou domaine public
+cerf-volant : https://stocksnap.io/photo/kite-park-4DUVZGC9AD, CC0 ou domaine public
+cadeau-noir : https://stocksnap.io/photo/gift-box-YZOCM3TBYT, CC0 ou domaine public
+ukulele : https://stocksnap.io/photo/ukulele-music-5ZPN66JSA4, CC0 ou domaine public
+ourson : https://stocksnap.io/photo/teddybear-toy-AAPS1PYWT4, CC0 ou domaine public
+cupcake : https://creativecommons.org/publicdomain/zero/1.0/, CC0 ou domaine public
+boxe : https://commons.wikimedia.org/wiki/File:Direct_hit_(Unsplash, CC0 ou domaine public
+tractions : https://commons.wikimedia.org/wiki/File:Dubai_workout_(Unsplash, CC0 ou domaine public
+duo-force : https://commons.wikimedia.org/wiki/File:Strength_training_(Unsplash, CC0 ou domaine public
+taxi : https://commons.wikimedia.org/wiki/File:Catch_a_CAB_(Unsplash, CC0 ou domaine public
+voiture-ombre : https://commons.wikimedia.org/wiki/File:Mercedes_minimal_silhouette_(Unsplash, CC0 ou domaine public
+ananas : https://commons.wikimedia.org/wiki/File:Dreamland_Beach,_Indonesia_(Unsplash, CC0 ou domaine public
+skyline : https://commons.wikimedia.org/wiki/File:Dubai_skyline_unsplash.jpg, CC0 ou domaine public
+ile : https://commons.wikimedia.org/wiki/File:Oia,_Greece_(Unsplash, CC0 ou domaine public
+creme-main : https://stocksnap.io/photo/woman-skin-ZD257KAS8U, CC0 ou domaine public
+oeil-bleu : https://stocksnap.io/photo/eye-closeup-LXZ77IYCTB, CC0 ou domaine public
+galets-spa : https://stocksnap.io/photo/spa-wellness-PL9R5H2KKH, CC0 ou domaine public
+palette-fard : https://stocksnap.io/photo/makeup-beauty-SSSLXNZ1RQ, CC0 ou domaine public
+vernis : https://stocksnap.io/photo/pink-nail-P9PJ0EGPGJ, CC0 ou domaine public
+barbe : https://stocksnap.io/photo/beard-hair-4EF3FFEA23, CC0 ou domaine public
+rasage : https://stocksnap.io/photo/man-shaving-BFASQPNDEK, CC0 ou domaine public
+levres : https://stocksnap.io/photo/makeup-people-G40JKFC5I5, CC0 ou domaine public
+maquillage : https://stocksnap.io/photo/makeup-people-G40JKFC5I5, CC0 ou domaine public
+bijoux : https://stocksnap.io/photo/diamond-gems-7HKWIHL9FL, CC0 ou domaine public
+manteau-jaune : https://stocksnap.io/photo/person-woman-5GB7LPF8SD, CC0 ou domaine public
+manteau-roux : https://stocksnap.io/photo/beautiful-beauty-OGBFDCHPEZ, CC0 ou domaine public
+fourrure : https://stocksnap.io/photo/woman-fashion-94TN6BQCV4, CC0 ou domaine public
+chapeau-nuit : https://stocksnap.io/photo/blackandwhite-monochrome-XZI69BCJTX, CC0 ou domaine public
+parapluie-rouge : https://stocksnap.io/photo/woman-urban-RINKTXXV3I, CC0 ou domaine public
+rose-mur : https://stocksnap.io/photo/woman-jumping-2NQCKGAMDR, CC0 ou domaine public
+violet-mur : https://stocksnap.io/photo/woman-model-AFTD5SKTT9, CC0 ou domaine public
+bouclettes-rue : https://stocksnap.io/photo/woman-model-YIRJON82L8, CC0 ou domaine public
+escarpins : https://stocksnap.io/photo/heels-woman-UCS1ZWYFFH, CC0 ou domaine public
+trench-rose : https://stocksnap.io/photo/urban-heels-WMA6XJ29UW, CC0 ou domaine public
+jean : https://stocksnap.io/photo/blue-denim-QBSVGRFT2Y, CC0 ou domaine public
+robe-orange : https://stocksnap.io/photo/beautiful-woman-MCQZDECWU5, CC0 ou domaine public
+sac-cartable : https://stocksnap.io/photo/bag-leather-DQCQ6W96UC, CC0 ou domaine public
+bonnet-vert : https://creativecommons.org/publicdomain/zero/1.0/, CC0 ou domaine public
+gobelet : https://stocksnap.io/photo/people-woman-L1IARTVGHE, CC0 ou domaine public
+laine : https://stocksnap.io/photo/yarn-thread-CMKJKIEJ5F, CC0 ou domaine public
+bobines : https://stocksnap.io/photo/thread-spools-OT78IG5U1C, CC0 ou domaine public
+lutins : https://stocksnap.io/photo/christmas-gnome-ZJSI6MSWBQ, CC0 ou domaine public
+fauteuil : https://stocksnap.io/photo/house-interior-XCOZ3XTV7M, CC0 ou domaine public
+vases : https://stocksnap.io/photo/flower-vase-T4F8EDTB2E, CC0 ou domaine public
+marguerite : https://stocksnap.io/photo/flower-vase-TIKIL6JEJP, CC0 ou domaine public
+citrouilles : https://stocksnap.io/photo/autumn-minimalist-U9FDQVP6HZ, CC0 ou domaine public
+miroir-or : https://stocksnap.io/photo/old-mirror-MV6XJEPOIF, CC0 ou domaine public
+fauteuil-velours : https://stocksnap.io/photo/interior-chair-E3PW2UR6AE, CC0 ou domaine public
+jarres : https://stocksnap.io/photo/jars-blur-JKJS3BCD7N, CC0 ou domaine public
+commode : https://stocksnap.io/photo/minimal-furniture-41AH9JPWSN, CC0 ou domaine public
+chambre-bois : https://stocksnap.io/photo/bed-bedroom-NNZ04PGNFD, CC0 ou domaine public
+terrasse : https://stocksnap.io/photo/patio-furniture-ZHZOIIFITB, CC0 ou domaine public
+salon-gris : https://stocksnap.io/photo/interior-design-HIH67XC5G0, CC0 ou domaine public
+croissants : https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873, CC0 ou domaine public
+jus : https://commons.wikimedia.org/wiki/File:Juices_-_Pho,_Brighton_2026-08-14.jpg, CC0 ou domaine public
+orange-verte : https://commons.wikimedia.org/wiki/File:Orange_Fruit_(Unsplash, CC0 ou domaine public
+bouquet-bleu : https://commons.wikimedia.org/wiki/File:White_floral_bouquet_in_sunlight_(Unsplash, CC0 ou domaine public
+bouquet-jardin : https://commons.wikimedia.org/wiki/File:Valentine%27s_bouquet_(Unsplash, CC0 ou domaine public
+tulipes-champ : https://commons.wikimedia.org/wiki/File:Tulip_bouquets_in_pink_paper_(Unsplash, CC0 ou domaine public
+bouquet-papier : https://commons.wikimedia.org/wiki/File:Paper-wrapped_bouquet_(Unsplash, CC0 ou domaine public
+casque-vr : https://stocksnap.io/photo/virtual-reality-PFHFKXTMYD, CC0 ou domaine public
+tel-coucher : https://stocksnap.io/photo/mobile-phone-OTXXTGE7H1, CC0 ou domaine public
+tel-repas : https://stocksnap.io/photo/food-plate-YEBI1N2K7S, CC0 ou domaine public
+ecouteurs : https://stocksnap.io/photo/headphones-desk-IJNKVI0ELP, CC0 ou domaine public
+ampoule-claire : https://www.rawpixel.com/image/5923905/photo-image-white-background-light-public-domain, CC0 ou domaine public
+casque-rouge : https://www.rawpixel.com/image/5909910/image-public-domain-headphones-red, CC0 ou domaine public
+casque-pastel : https://stocksnap.io/photo/headphones-music-1IXTRXOWOE, CC0 ou domaine public
+joystick : https://wordpress.org/photos/photo/86567ab106/, CC0 ou domaine public
+ecran-tel : https://www.rawpixel.com/image/5909353/image-public-domain-mockup-free, CC0 ou domaine public
+damier-course : https://www.rawpixel.com/image/5922587/free-race-car-flag-public-domain-cc0-photo, CC0 ou domaine public
+
+Premières photos : ivanfonin/cc0-photos, peterducai/free_art (CC0), thèmes WordPress Twenty Twenty-Four et Twenty Twenty-Five (photos CC0, listées dans leurs fichiers readme),
+trompette : https://ids.si.edu/ids/download?id=NMAAHC-2008_16_1-3_001.tif (Smithsonian, CC0), roses et peinture : Berthe Morisot (domaine public). Papiers : faits pour MeePhoto.

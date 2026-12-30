@@ -1,12 +1,13 @@
 {
- "version": "1.0.1",
+ "version": "1.1.0",
  "socle": "1.0.0",
- "fichier": "meephoto-1.0.1.gz",
- "taille": 2264443,
- "sha256": "3f5242bf31fa9dc34172b510f3b1a4ba1ca29aba0e166822bfa8cd3b93449dfc",
+ "fichier": "meephoto-1.1.0.gz",
+ "taille": 40536570,
+ "sha256": "c8c59e4a64dd573534c26815a07756a2e75182957af8f37872f332e0c3c6f456",
  "nouveautes": [
-  "Bannières YouTube, avec la zone visible sur téléphone",
-  "Dégradés ronds et transparents, bouton Remplir toute l'image",
-  "Trois nouveaux modèles et des petits bugs en moins"
+  "501 modèles tout neufs, avec de vraies photos : posts, stories, miniatures, affiches, CV, menus, invitations, logos…",
+  "Des diapos : plusieurs pages, plein écran, et export en PDF ou PowerPoint",
+  "« Accorder au décor » : ta photo prend les couleurs et la lumière du fond, en un clic",
+  "520 photos gratuites et libres de droits, rangées par thème"
  ]
 }

@@ -7,5 +7,7 @@ ag-psd, Agamnentzar : licence MIT. https://github.com/Agamnentzar/ag-psd
 Electron et Chromium : voir LICENSE.electron.txt et LICENSES.chromium.html dans le dossier du logiciel.
 Polices : licences SIL Open Font License ou Apache 2.0, une par police, dans le code du logiciel (app/fonts).
 
+Photos fournies avec les modèles : CC0 ou domaine public. La source de chacune est dans `PHOTOS.txt`.
+
 Texte de la licence Apache 2.0 : https://www.apache.org/licenses/LICENSE-2.0
 Texte de la licence MIT : https://opensource.org/license/mit
