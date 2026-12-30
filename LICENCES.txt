@@ -1,0 +1,11 @@
+MeePhoto utilise ces travaux libres :
+
+Détourage (sujet.onnx) : modèle IS-Net « general use », du projet DIS de Xuebin Qin et al.
+  https://github.com/xuebinqin/DIS  Licence Apache 2.0. Version ONNX diffusée par le projet rembg (licence MIT), réduite ici en 8 bits.
+ONNX Runtime Web, Microsoft : licence MIT. https://github.com/microsoft/onnxruntime
+ag-psd, Agamnentzar : licence MIT. https://github.com/Agamnentzar/ag-psd
+Electron et Chromium : voir LICENSE.electron.txt et LICENSES.chromium.html dans le dossier du logiciel.
+Polices : licences SIL Open Font License ou Apache 2.0, une par police, dans le code du logiciel (app/fonts).
+
+Texte de la licence Apache 2.0 : https://www.apache.org/licenses/LICENSE-2.0
+Texte de la licence MIT : https://opensource.org/license/mit

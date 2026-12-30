@@ -1,0 +1,10 @@
+{
+ "version": "1.0.0",
+ "socle": "1.0.0",
+ "fichier": "meephoto-1.0.0.gz",
+ "taille": 2263269,
+ "sha256": "6056beb7a63a384d0bcb129b7eb9c79974eafeabdcf94320cfcc472917dc09f1",
+ "nouveautes": [
+  "Première version de MeePhoto"
+ ]
+}
